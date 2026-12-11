@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: danmakuFont, MS PGothic, 18, &H00FFFFFF, &H00FFFFFF, &H00000000, &H00000000, 1, 0, 0, 0, 100, 100, 0.00, 0.00, 1, 1, 0, 2, 20, 20, 20, 0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 3,0:00:12.27,0:00:20.27,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,18,-90,18)}聞こえない
+Dialogue: 3,0:00:12.42,0:00:20.42,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんばんは！
+Dialogue: 3,0:00:12.67,0:00:20.67,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}こんばんは！
+Dialogue: 3,0:00:12.87,0:00:20.87,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,72,-108,72)}こんばんは！
+Dialogue: 3,0:00:12.95,0:00:20.95,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,90,-108,90)}こんばんは！
+Dialogue: 3,0:00:13.45,0:00:21.45,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,108,-108,108)}こんばんは！
+Dialogue: 3,0:00:13.46,0:00:21.46,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,126,-108,126)}こんばんは！
+Dialogue: 3,0:00:13.77,0:00:21.77,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,144,-144,144)}音聞こえないかも
+Dialogue: 3,0:00:13.79,0:00:21.79,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(694,162,-54,162)}あれ？
+Dialogue: 3,0:00:14.47,0:00:22.47,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,180,-144,180)}音聞こえないー！
+Dialogue: 3,0:00:14.59,0:00:22.59,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,198,-108,198)}こんばんは！
+Dialogue: 3,0:00:15.44,0:00:23.44,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,216,-108,216)}こんばんは！
+Dialogue: 3,0:00:15.70,0:00:23.70,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,234,-90,234)}☆してる？
+Dialogue: 3,0:00:15.98,0:00:23.98,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,252,-108,252)}こんばんは！
+Dialogue: 3,0:00:15.98,0:00:23.98,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,270,-72,270)}早いね笑
+Dialogue: 3,0:00:16.07,0:00:24.07,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,288,-108,288)}こんばんは！
+Dialogue: 3,0:00:18.21,0:00:26.21,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,306,-90,306)}声が・・・
+Dialogue: 3,0:00:18.27,0:00:26.27,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,324,-144,324)}声が聞こえないよ
+Dialogue: 3,0:00:18.77,0:00:26.77,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(676,342,-36,342)}音が
+Dialogue: 3,0:00:18.80,0:00:26.80,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,360,-72,360)}お声が！
+Dialogue: 3,0:00:19.16,0:00:27.16,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんばんは！
+Dialogue: 3,0:00:19.56,0:00:27.56,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんばんは！
+Dialogue: 3,0:00:19.85,0:00:27.85,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}こんばんは！
+Dialogue: 3,0:00:21.05,0:00:29.05,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(676,72,-36,72)}無音
+Dialogue: 3,0:00:21.07,0:00:29.07,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,90,-144,90)}音が聞こえない！
+Dialogue: 3,0:00:21.37,0:00:29.37,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,108,-72,108)}またね笑
