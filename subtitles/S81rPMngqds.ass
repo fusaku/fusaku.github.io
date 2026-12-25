@@ -1,0 +1,65 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: danmakuFont, MS PGothic, 18, &H00FFFFFF, &H00FFFFFF, &H00000000, &H00000000, 1, 0, 0, 0, 100, 100, 0.00, 0.00, 1, 1, 0, 2, 20, 20, 20, 0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 3,0:00:12.00,0:00:20.00,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,18,-72,18)}もかろん
+Dialogue: 3,0:00:12.99,0:00:20.99,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんにちは！
+Dialogue: 3,0:00:13.80,0:00:21.80,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}こんにちは！
+Dialogue: 3,0:00:14.01,0:00:22.01,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,72,-252,72)}♪。.:＊・゜♪。.:＊・゜
+Dialogue: 3,0:00:14.47,0:00:22.47,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,90,-108,90)}こんにちは！
+Dialogue: 3,0:00:15.51,0:00:23.51,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,108,-126,108)}音生きてる？？
+Dialogue: 3,0:00:17.79,0:00:25.79,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,126,-144,126)}メリークリスマス
+Dialogue: 3,0:00:18.89,0:00:26.89,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,144,-180,144)}かわいい(≧∇≦)b
+Dialogue: 3,0:00:19.10,0:00:27.10,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,162,-108,162)}こんにちは！
+Dialogue: 3,0:00:19.28,0:00:27.28,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,180,-108,180)}こんにちは！
+Dialogue: 3,0:00:21.49,0:00:29.49,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんにちは！
+Dialogue: 3,0:00:23.66,0:00:31.66,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんにちは！
+Dialogue: 3,0:00:24.68,0:00:32.68,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,54,-252,54)}♪。.:＊・゜♪。.:＊・゜
+Dialogue: 3,0:00:26.24,0:00:34.24,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(676,72,-36,72)}☆？
+Dialogue: 3,0:00:27.66,0:00:35.66,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,90,-108,90)}こんにちは！
+Dialogue: 3,0:00:28.12,0:00:36.12,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,108,-162,108)}音が聞こえないよー
+Dialogue: 3,0:00:30.27,0:00:38.27,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(982,18,-342,18)}Telop: 【めりーくりすます❣️】
+Dialogue: 3,0:00:30.63,0:00:38.63,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,126,-108,126)}こんにちは！
+Dialogue: 3,0:00:31.20,0:00:39.20,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,144,-108,144)}こんにちは！
+Dialogue: 3,0:00:31.24,0:00:39.24,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,162,-216,162)}凄く綺麗‼️どうした⁉️
+Dialogue: 3,0:00:32.46,0:00:40.46,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんにちは！
+Dialogue: 3,0:00:32.60,0:00:40.60,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,180,-108,180)}こんにちは！
+Dialogue: 3,0:00:33.87,0:00:41.87,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}こんにちは！
+Dialogue: 3,0:00:36.12,0:00:44.12,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,72,-108,72)}こんにちは！
+Dialogue: 3,0:00:37.34,0:00:45.34,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,90,-108,90)}こんにちは！
+Dialogue: 3,0:00:39.60,0:00:47.60,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,18,-198,18)}メリークリスマス✨🎄✨
+Dialogue: 3,0:00:39.80,0:00:47.80,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,108,-108,108)}こんにちは！
+Dialogue: 3,0:00:39.88,0:00:47.88,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(676,126,-36,126)}☆w
+Dialogue: 3,0:00:40.23,0:00:48.23,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,144,-252,144)}可愛すぎますねすぎるけど無音
+Dialogue: 3,0:00:40.45,0:00:48.45,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,162,-108,162)}こんにちは！
+Dialogue: 3,0:00:41.65,0:00:49.65,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,36,-126,36)}音出てないよー
+Dialogue: 3,0:00:41.66,0:00:49.66,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,180,-108,180)}こんにちは！
+Dialogue: 3,0:00:42.15,0:00:50.15,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}こんにちは！
+Dialogue: 3,0:00:44.71,0:00:52.71,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,72,-180,72)}お誕生日おめでとう！
+Dialogue: 3,0:00:47.12,0:00:55.12,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,90,-108,90)}こんにちは！
+Dialogue: 3,0:00:50.15,0:00:58.15,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}音聞こえない
+Dialogue: 3,0:00:50.30,0:00:58.30,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんにちは！
+Dialogue: 3,0:00:50.79,0:00:58.79,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}こんにちは！
+Dialogue: 3,0:00:51.22,0:00:59.22,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,108,-72,108)}無音かも
+Dialogue: 3,0:00:51.26,0:00:59.26,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,126,-144,126)}☆になってない？
+Dialogue: 3,0:00:52.98,0:01:00.98,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,72,-90,72)}かわいい！
+Dialogue: 3,0:00:54.45,0:01:02.45,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(946,144,-306,144)}アプリ立ち上げ直すしかないかも！！
+Dialogue: 3,0:00:56.76,0:01:04.76,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,90,-126,90)}音聞こえないよ
+Dialogue: 3,0:00:57.64,0:01:05.64,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(676,162,-36,162)}無音
+Dialogue: 3,0:00:58.25,0:01:06.25,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんにちは！
+Dialogue: 3,0:00:58.25,0:01:06.25,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,180,-108,180)}☆みたい‼️
+Dialogue: 3,0:00:58.50,0:01:06.50,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,36,-90,36)}かわいい！
+Dialogue: 3,0:00:58.52,0:01:06.52,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(910,198,-270,198)}とってもかわいいけど無音だー笑
+Dialogue: 3,0:00:58.71,0:01:06.71,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,216,-126,216)}可愛いのでた♩
+Dialogue: 3,0:01:00.38,0:01:08.38,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}こんにちは！
+Dialogue: 3,0:01:00.55,0:01:08.55,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,108,-126,108)}聞こえないよー
+Dialogue: 3,0:01:02.03,0:01:10.03,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,72,-90,72)}かわいい！
+Dialogue: 3,0:01:02.09,0:01:10.09,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,126,-126,126)}聞こえないよー
