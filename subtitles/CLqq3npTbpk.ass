@@ -1,0 +1,559 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: danmakuFont, MS PGothic, 18, &H00FFFFFF, &H00FFFFFF, &H00000000, &H00000000, 1, 0, 0, 0, 100, 100, 0.00, 0.00, 1, 1, 0, 2, 20, 20, 20, 0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 3,0:00:12.00,0:00:20.00,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1108,18,-468,18)}Happy New Year Harrrrchan~
+Dialogue: 3,0:00:13.17,0:00:21.17,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,36,-90,36)}あけおめ〜
+Dialogue: 3,0:00:13.43,0:00:21.43,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}こんばんは！
+Dialogue: 3,0:00:14.51,0:00:22.51,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,72,-126,72)}rrrrrrr
+Dialogue: 3,0:00:14.79,0:00:22.79,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,90,-162,90)}あけおめぇーーー🐏
+Dialogue: 3,0:00:15.72,0:00:23.72,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(928,108,-288,108)}あけましておめでとうございます！
+Dialogue: 3,0:00:16.39,0:00:24.39,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,126,-90,126)}あけおめ！
+Dialogue: 3,0:00:16.86,0:00:24.86,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,144,-216,144)}あけましておめでとう！！
+Dialogue: 3,0:00:17.52,0:00:25.52,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(928,162,-288,162)}あけましておめでとうございます！
+Dialogue: 3,0:00:17.66,0:00:25.66,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,180,-108,180)}こんばんは！
+Dialogue: 3,0:00:18.88,0:00:26.88,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,198,-108,198)}こんばんは！
+Dialogue: 3,0:00:19.13,0:00:27.13,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,216,-108,216)}あけおメェ🐏
+Dialogue: 3,0:00:21.31,0:00:29.31,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんばんは！
+Dialogue: 3,0:00:21.54,0:00:29.54,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(946,36,-306,36)}あけましておめでとうございます☺︎
+Dialogue: 3,0:00:26.27,0:00:34.27,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,54,-180,54)}あけましておめでとう
+Dialogue: 3,0:00:26.32,0:00:34.32,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,72,-126,72)}初はーちゃん！
+Dialogue: 3,0:00:26.83,0:00:34.83,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(928,90,-288,90)}あけましておめでとうございます🎊
+Dialogue: 3,0:00:27.16,0:00:35.16,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,108,-198,108)}明けましておめでとう✨
+Dialogue: 3,0:00:27.24,0:00:35.24,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,126,-108,126)}こんばんは！
+Dialogue: 3,0:00:28.09,0:00:36.09,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,144,-72,144)}あけおめ
+Dialogue: 3,0:00:28.61,0:00:36.61,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,162,-108,162)}こんばんは！
+Dialogue: 3,0:00:29.74,0:00:37.74,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,18,-180,18)}元日から嬉しい！！！
+Dialogue: 3,0:00:31.15,0:00:39.15,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,36,-90,36)}あけおめ❗
+Dialogue: 3,0:00:34.62,0:00:42.62,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,54,-144,54)}|´-`)ﾁﾗｯ
+Dialogue: 3,0:00:34.99,0:00:42.99,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,72,-72,72)}うん！！
+Dialogue: 3,0:00:37.61,0:00:45.61,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,90,-108,90)}クイズ見たよ
+Dialogue: 3,0:00:40.22,0:00:48.22,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,18,-162,18)}寝正月してまーす！
+Dialogue: 3,0:00:42.10,0:00:50.10,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,36,-216,36)}eat already?
+Dialogue: 3,0:00:43.71,0:00:51.71,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,54,-180,54)}どんな1年でしたか？
+Dialogue: 3,0:00:47.03,0:00:55.03,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,72,-234,72)}Harrrrrrrchan
+Dialogue: 3,0:00:49.00,0:00:57.00,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんばんは！
+Dialogue: 3,0:00:49.04,0:00:57.04,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,90,-198,90)}今日は初詣行ってない？
+Dialogue: 3,0:00:50.20,0:00:58.20,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(910,36,-270,36)}紅白から帰ってきて何してたの？
+Dialogue: 3,0:00:51.30,0:00:59.30,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,108,-180,108)}最高の年越しでした！
+Dialogue: 3,0:00:51.75,0:00:59.75,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}ヤッホー👋😃
+Dialogue: 3,0:00:53.70,0:01:01.70,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,126,-198,126)}あけましておめでとう🎍
+Dialogue: 3,0:00:53.85,0:01:01.85,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,144,-108,144)}こんばんは！
+Dialogue: 3,0:00:57.15,0:01:05.15,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんばんは！
+Dialogue: 3,0:00:57.52,0:01:05.52,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,72,-216,72)}good evening
+Dialogue: 3,0:00:58.30,0:01:06.30,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんばんは！
+Dialogue: 3,0:01:03.74,0:01:11.74,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}あけおめ⛩🎍
+Dialogue: 3,0:01:05.30,0:01:13.30,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんばんは！
+Dialogue: 3,0:01:06.40,0:01:14.40,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんばんは！
+Dialogue: 3,0:01:10.42,0:01:18.42,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,72,-108,72)}こんばんは！
+Dialogue: 3,0:01:10.59,0:01:18.59,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1162,90,-522,90)}Happy New Year Harrrrrrrrchan
+Dialogue: 3,0:01:10.94,0:01:18.94,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,108,-180,108)}明けましておめでとう
+Dialogue: 3,0:01:12.24,0:01:20.24,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,54,-126,54)}おつかれさま！
+Dialogue: 3,0:01:15.50,0:01:23.50,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,18,-90,18)}あけおめ〜
+Dialogue: 3,0:01:16.65,0:01:24.65,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,36,-72,36)}うんうん
+Dialogue: 3,0:01:21.54,0:01:29.54,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}こんばんは！
+Dialogue: 3,0:01:21.89,0:01:29.89,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,72,-162,72)}ゆっくり休めたのね
+Dialogue: 3,0:01:22.68,0:01:30.68,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,90,-108,90)}こんばんは！
+Dialogue: 3,0:01:28.30,0:01:36.30,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,18,-216,18)}ゆっくりやすめたんだね！
+Dialogue: 3,0:01:28.99,0:01:36.99,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんばんは！
+Dialogue: 3,0:01:29.11,0:01:37.11,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,108,-108,108)}こんばんは！
+Dialogue: 3,0:01:29.55,0:01:37.55,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,54,-126,54)}おせち詰め係！
+Dialogue: 3,0:01:30.71,0:01:38.71,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,72,-108,72)}こんばんは！
+Dialogue: 3,0:01:31.52,0:01:39.52,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,90,-108,90)}こんばんは！
+Dialogue: 3,0:01:33.79,0:01:41.79,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,126,-180,126)}13時までは寝たね〜
+Dialogue: 3,0:01:34.66,0:01:42.66,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,144,-72,144)}おせち！
+Dialogue: 3,0:01:38.27,0:01:46.27,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(694,18,-54,18)}今来た
+Dialogue: 3,0:01:43.29,0:01:51.29,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}夜寝れないね
+Dialogue: 3,0:01:43.82,0:01:51.82,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}初夢は観た？
+Dialogue: 3,0:01:49.42,0:01:57.42,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,18,-126,18)}はじめまして！
+Dialogue: 3,0:01:50.87,0:01:58.87,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,72,-216,72)}完全な寝正月で良すぎるw
+Dialogue: 3,0:01:52.89,0:02:00.89,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(964,36,-324,36)}CDTVの２回目はあまり覚えていない
+Dialogue: 3,0:01:54.12,0:02:02.12,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,54,-72,54)}みてた！
+Dialogue: 3,0:01:58.26,0:02:06.26,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,18,-180,18)}格付けチェックは！？
+Dialogue: 3,0:01:59.44,0:02:07.44,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1216,72,-576,72)}congratulations yesterday on nhk
+Dialogue: 3,0:02:01.82,0:02:09.82,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,36,-126,36)}相棒見てたのか
+Dialogue: 3,0:02:02.65,0:02:10.65,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1036,54,-396,54)}あけおめ➰➰➰➰🐏🤍今年もよろしくね➰➰❕❕
+Dialogue: 3,0:02:04.78,0:02:12.78,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,90,-216,90)}私も相棒見てたー！大好き
+Dialogue: 3,0:02:05.95,0:02:13.95,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,108,-108,108)}こんばんは！
+Dialogue: 3,0:02:08.44,0:02:16.44,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1018,18,-378,18)}What is aibou special
+Dialogue: 3,0:02:08.52,0:02:16.52,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,72,-108,72)}こんばんは！
+Dialogue: 3,0:02:08.80,0:02:16.80,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,126,-108,126)}こんばんは！
+Dialogue: 3,0:02:09.96,0:02:17.96,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんばんは！
+Dialogue: 3,0:02:10.05,0:02:18.05,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(910,144,-270,144)}はむにぎり近くに置かないように
+Dialogue: 3,0:02:11.62,0:02:19.62,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}あけおメェー
+Dialogue: 3,0:02:11.81,0:02:19.81,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,162,-108,162)}こんばんは！
+Dialogue: 3,0:02:13.25,0:02:21.25,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,90,-108,90)}こんばんは！
+Dialogue: 3,0:02:14.86,0:02:22.86,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,108,-180,108)}すき焼きのところだ！
+Dialogue: 3,0:02:15.25,0:02:23.25,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,180,-180,180)}どんな1年でしたか？
+Dialogue: 3,0:02:16.25,0:02:24.25,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,198,-162,198)}孤独のグルメ観た！
+Dialogue: 3,0:02:18.78,0:02:26.78,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(964,18,-324,18)}お疲れ様です！羊さんが主役の年ですね
+Dialogue: 3,0:02:21.59,0:02:29.59,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1216,36,-576,36)}yiii, today hachan no made up ka
+Dialogue: 3,0:02:21.82,0:02:29.82,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1216,54,-576,54)}congratulations yesterday nhk 红白
+Dialogue: 3,0:02:23.45,0:02:31.45,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,72,-162,72)}秋元才加さん出てた
+Dialogue: 3,0:02:24.33,0:02:32.33,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,90,-108,90)}こんばんは！
+Dialogue: 3,0:02:24.95,0:02:32.95,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,108,-90,108)}なるほど！
+Dialogue: 3,0:02:27.25,0:02:35.25,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,18,-198,18)}最高です！ありがとう！
+Dialogue: 3,0:02:31.54,0:02:39.54,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんばんは！
+Dialogue: 3,0:02:33.90,0:02:41.90,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(694,54,-54,54)}ね！！
+Dialogue: 3,0:02:34.30,0:02:42.30,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,72,-108,72)}こんばんは！
+Dialogue: 3,0:02:36.79,0:02:44.79,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,18,-144,18)}おつかれさまです
+Dialogue: 3,0:02:37.71,0:02:45.71,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,90,-108,90)}こんばんは！
+Dialogue: 3,0:02:38.14,0:02:46.14,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,108,-126,108)}夏色よかった！
+Dialogue: 3,0:02:40.89,0:02:48.89,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,36,-90,36)}あけおめ🐏
+Dialogue: 3,0:02:45.37,0:02:53.37,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,18,-126,18)}お疲れ様です！
+Dialogue: 3,0:02:47.34,0:02:55.34,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,54,-126,54)}もっさん、大物
+Dialogue: 3,0:02:49.07,0:02:57.07,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんばんは！
+Dialogue: 3,0:02:50.67,0:02:58.67,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,72,-108,72)}こんばんは！
+Dialogue: 3,0:02:51.97,0:02:59.97,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,90,-108,90)}こんばんは！
+Dialogue: 3,0:02:56.35,0:03:04.35,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんばんは！
+Dialogue: 3,0:02:56.79,0:03:04.79,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,54,-72,54)}うんうん
+Dialogue: 3,0:03:14.44,0:03:22.44,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(946,18,-306,18)}Happy New Yearrrr
+Dialogue: 3,0:03:17.32,0:03:25.32,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(928,36,-288,36)}すべては途中経過の歌詞みたいだね
+Dialogue: 3,0:03:31.97,0:03:39.97,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,18,-126,18)}見つけました！
+Dialogue: 3,0:03:33.53,0:03:41.53,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(964,36,-324,36)}Naisuuuu i watched
+Dialogue: 3,0:03:34.68,0:03:42.68,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}❤️🤍❤️🤍
+Dialogue: 3,0:03:35.06,0:03:43.06,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,72,-198,72)}おめでとう！お疲れ様ー
+Dialogue: 3,0:03:35.71,0:03:43.71,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,90,-162,90)}紅白良かったです！
+Dialogue: 3,0:03:36.16,0:03:44.16,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1054,108,-414,108)}あけましておめでとう御座います。今年もよろしく
+Dialogue: 3,0:03:37.10,0:03:45.10,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,126,-126,126)}見つけたぜー👀
+Dialogue: 3,0:03:37.61,0:03:45.61,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,144,-90,144)}良かったね
+Dialogue: 3,0:03:37.70,0:03:45.70,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,162,-162,162)}ばっちり見えたよ！
+Dialogue: 3,0:03:38.58,0:03:46.58,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,180,-216,180)}ニッコニコで可愛かった！
+Dialogue: 3,0:03:39.03,0:03:47.03,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(928,198,-288,198)}あけましておめでとうございます♪
+Dialogue: 3,0:03:40.41,0:03:48.41,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,18,-126,18)}可愛かったなー
+Dialogue: 3,0:03:41.79,0:03:49.79,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,36,-144,36)}見つけたよ〜！！
+Dialogue: 3,0:03:42.56,0:03:50.56,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,216,-234,216)}sugoii kohaku
+Dialogue: 3,0:03:43.97,0:03:51.97,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,54,-72,54)}見ました
+Dialogue: 3,0:03:45.76,0:03:53.76,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,72,-144,72)}Excited?
+Dialogue: 3,0:03:48.73,0:03:56.73,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,18,-198,18)}胸が張り裂けそうだった
+Dialogue: 3,0:03:50.06,0:03:58.06,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1144,36,-504,36)}Watched from Malaysia too ^^
+Dialogue: 3,0:03:50.14,0:03:58.14,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,90,-108,90)}こんばんは！
+Dialogue: 3,0:03:50.36,0:03:58.36,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,108,-162,108)}すぐ見つけれたよ！
+Dialogue: 3,0:03:52.83,0:04:00.83,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,54,-144,54)}ニコニコだったね
+Dialogue: 3,0:03:52.98,0:04:00.98,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,126,-180,126)}カメラワーク愛あった
+Dialogue: 3,0:03:53.37,0:04:01.37,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,144,-108,144)}こんばんは！
+Dialogue: 3,0:03:56.79,0:04:04.79,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,18,-198,18)}バッチリ映ってた☺︎！
+Dialogue: 3,0:03:58.51,0:04:06.51,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(910,36,-270,36)}夏色でも映ってたの見れました！
+Dialogue: 3,0:03:58.80,0:04:06.80,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,72,-216,72)}全体見られた！よかった！
+Dialogue: 3,0:03:59.06,0:04:07.06,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,90,-72,90)}wkwk
+Dialogue: 3,0:04:05.04,0:04:13.04,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,18,-252,18)}☆映るの遅かったけど見っけた
+Dialogue: 3,0:04:05.95,0:04:13.95,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,54,-180,54)}いいシーンだった！！
+Dialogue: 3,0:04:07.98,0:04:15.98,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1018,36,-378,36)}カメラワークに愛感じた！みんな映してくれて
+Dialogue: 3,0:04:11.15,0:04:19.15,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,72,-162,72)}胸が張り裂けました
+Dialogue: 3,0:04:11.96,0:04:19.96,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,90,-216,90)}☆あちゃんは気がついた？
+Dialogue: 3,0:04:12.13,0:04:20.13,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(928,108,-288,108)}☆側で分かりやすいく映ってた！！
+Dialogue: 3,0:04:17.57,0:04:25.57,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}sukish
+Dialogue: 3,0:04:18.16,0:04:26.16,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんばんは！
+Dialogue: 3,0:04:18.91,0:04:26.91,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,54,-144,54)}めちゃ見つけた〜
+Dialogue: 3,0:04:23.36,0:04:31.36,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,72,-108,72)}こんばんは！
+Dialogue: 3,0:04:24.90,0:04:32.90,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,90,-108,90)}こんばんは！
+Dialogue: 3,0:04:27.43,0:04:35.43,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,18,-90,18)}見つけたよ
+Dialogue: 3,0:04:28.00,0:04:36.00,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(910,36,-270,36)}お ば あちゃんは気がついた？
+Dialogue: 3,0:04:38.31,0:04:46.31,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,18,-252,18)}めっちゃ楽しそうで嬉しかった
+Dialogue: 3,0:04:39.10,0:04:47.10,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(910,36,-270,36)}新衣装もめっちゃ似合ってた！！
+Dialogue: 3,0:04:42.27,0:04:50.27,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,54,-234,54)}昔　ひななも相棒にでてた。
+Dialogue: 3,0:04:48.66,0:04:56.66,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1000,18,-360,18)}大賀彩姫ちゃん、高身長だからすぐ分かった
+Dialogue: 3,0:04:49.74,0:04:57.74,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(928,36,-288,36)}足が伸びてるのがまた可愛いかった
+Dialogue: 3,0:04:51.96,0:04:59.96,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}こんばんは！
+Dialogue: 3,0:04:52.85,0:05:00.85,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,72,-108,72)}こんばんは！
+Dialogue: 3,0:04:53.02,0:05:01.02,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1504,90,-864,90)}全体もそうだし、ひとりひとりはっきり見えるように抜いてくれててカメラマンさんありがとう！って感じ
+Dialogue: 3,0:05:01.29,0:05:09.29,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,18,-72,18)}やさしい
+Dialogue: 3,0:05:05.09,0:05:13.09,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,36,-126,36)}親戚増えた？笑
+Dialogue: 3,0:05:05.27,0:05:13.27,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,54,-216,54)}画面がキラキラしてた！！
+Dialogue: 3,0:05:07.51,0:05:15.51,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,72,-180,72)}1 2 mayb 3
+Dialogue: 3,0:05:09.99,0:05:17.99,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(658,18,-18,18)}👏
+Dialogue: 3,0:05:13.77,0:05:21.77,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,36,-252,36)}大勢の中から見つけるの楽しい
+Dialogue: 3,0:05:17.75,0:05:25.75,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,54,-216,54)}日本のサンフラワーですね
+Dialogue: 3,0:05:19.74,0:05:27.74,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,18,-90,18)}目立ってた
+Dialogue: 3,0:05:22.78,0:05:30.78,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,36,-72,36)}日本代表
+Dialogue: 3,0:05:24.39,0:05:32.39,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,72,-234,72)}はーちゃんすぐに分かった。
+Dialogue: 3,0:05:27.62,0:05:35.62,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,54,-216,54)}ご家族も見つけてくれた⁇
+Dialogue: 3,0:05:33.31,0:05:41.31,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,18,-198,18)}あけましておめでとう〜
+Dialogue: 3,0:05:35.83,0:05:43.83,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1054,36,-414,36)}めっちゃ楽しそうでこちらも幸せになりました☺️
+Dialogue: 3,0:05:44.14,0:05:52.14,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんばんは！
+Dialogue: 3,0:05:56.87,0:06:04.87,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(982,18,-342,18)}幸せな時間だった！最高の大晦日だった！
+Dialogue: 3,0:05:59.62,0:06:07.62,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんばんは！
+Dialogue: 3,0:06:01.07,0:06:09.07,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,54,-216,54)}最前列で映ってましたね！
+Dialogue: 3,0:06:05.42,0:06:13.42,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(964,18,-324,18)}おりんちゃんがポケモンマスターすぎた
+Dialogue: 3,0:06:07.95,0:06:15.95,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,36,-126,36)}愛しかないね！
+Dialogue: 3,0:06:09.24,0:06:17.24,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,54,-252,54)}AKBは盛り上げにもってこい
+Dialogue: 3,0:06:09.90,0:06:17.90,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,72,-198,72)}お蕎麦たべましたか？🤭
+Dialogue: 3,0:06:11.83,0:06:19.83,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,90,-90,90)}かわいい！
+Dialogue: 3,0:06:12.72,0:06:20.72,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1054,108,-414,108)}ウインクの回数数えながらだと、目が足りなかった
+Dialogue: 3,0:06:12.79,0:06:20.79,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,126,-108,126)}こんばんは！
+Dialogue: 3,0:06:13.14,0:06:21.14,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,144,-162,144)}全員でっていいね😊
+Dialogue: 3,0:06:16.31,0:06:24.31,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,18,-198,18)}AKBを探せ！だった笑
+Dialogue: 3,0:06:21.46,0:06:29.46,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(946,36,-306,36)}綾瀬はーちゃん、こんばんはーちゃん
+Dialogue: 3,0:06:32.03,0:06:40.03,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1000,18,-360,18)}やっぱり音楽っていいな〜って思ったよ！！
+Dialogue: 3,0:06:33.92,0:06:41.92,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんばんは！
+Dialogue: 3,0:06:38.57,0:06:46.57,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(946,54,-306,54)}スカート気にしててたのはーちゃん？
+Dialogue: 3,0:06:39.16,0:06:47.16,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(928,72,-288,72)}nicerrrrr Hachan
+Dialogue: 3,0:06:44.46,0:06:52.46,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(928,18,-288,18)}盛り上げスカしてないの最高だった
+Dialogue: 3,0:06:49.44,0:06:57.44,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんばんは！
+Dialogue: 3,0:06:50.30,0:06:58.30,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,54,-144,54)}景気は良かったね
+Dialogue: 3,0:06:55.95,0:07:03.95,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,18,-216,18)}夏色めっちゃ弾けてた！！
+Dialogue: 3,0:07:04.62,0:07:12.62,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(946,18,-306,18)}日本を元気にするのはAKBなんよな
+Dialogue: 3,0:07:06.65,0:07:14.65,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(658,36,-18,36)}笑
+Dialogue: 3,0:07:17.97,0:07:25.97,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんばんは！
+Dialogue: 3,0:07:27.61,0:07:35.61,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,18,-126,18)}キラキラでした
+Dialogue: 3,0:07:29.09,0:07:37.09,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(964,36,-324,36)}そういうふう認識してもらえるの嬉しい
+Dialogue: 3,0:07:36.04,0:07:44.04,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(964,18,-324,18)}弾けてて一瞬でAKBの場所がわかる！
+Dialogue: 3,0:07:48.34,0:07:56.34,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,18,-162,18)}新衣装、素敵だった
+Dialogue: 3,0:07:49.97,0:07:57.97,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1018,36,-378,36)}はーちゃん見つけた時テンション上がったー😆
+Dialogue: 3,0:07:55.55,0:08:03.55,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,54,-180,54)}新衣装かわいい！🩶🤍
+Dialogue: 3,0:07:57.83,0:08:05.83,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1018,18,-378,18)}New outfit super nice
+Dialogue: 3,0:07:59.27,0:08:07.27,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,36,-126,36)}新衣装すごかた
+Dialogue: 3,0:08:00.24,0:08:08.24,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(910,72,-270,72)}最高のお正月じゃないですか☺️
+Dialogue: 3,0:08:03.12,0:08:11.12,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,90,-90,90)}初見です！
+Dialogue: 3,0:08:15.48,0:08:23.48,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,18,-144,18)}はーちゃん専用！
+Dialogue: 3,0:08:21.70,0:08:29.70,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,36,-234,36)}あの衣装劇場で見れるかな？
+Dialogue: 3,0:08:22.28,0:08:30.28,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,54,-216,54)}名前入りの衣装、何着目❓
+Dialogue: 3,0:08:23.61,0:08:31.61,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,18,-252,18)}デザインのフレーズがまた熱い
+Dialogue: 3,0:08:28.29,0:08:36.29,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,72,-162,72)}腕のロゴが泣ける🥹
+Dialogue: 3,0:08:33.17,0:08:41.17,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,18,-144,18)}優しい世界だなー
+Dialogue: 3,0:08:36.15,0:08:44.15,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(964,36,-324,36)}1%でも諦めきれないのメッセージ最高
+Dialogue: 3,0:08:37.52,0:08:45.52,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}こんばんは！
+Dialogue: 3,0:08:41.16,0:08:49.16,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1288,72,-648,72)}2027 will be good year for Harrrchan
+Dialogue: 3,0:08:48.77,0:08:56.77,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんばんは！
+Dialogue: 3,0:08:55.04,0:09:03.04,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,36,-144,36)}フレーズいい！！
+Dialogue: 3,0:09:10.32,0:09:18.32,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,18,-198,18)}オサレさんに大拍手👏🏻
+Dialogue: 3,0:09:14.25,0:09:22.25,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1324,36,-684,36)}The designs are very detailed. Amazing
+Dialogue: 3,0:09:15.03,0:09:23.03,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}こんばんは！
+Dialogue: 3,0:09:17.45,0:09:25.45,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,72,-180,72)}また歌詞解釈しないと
+Dialogue: 3,0:09:18.94,0:09:26.94,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,18,-234,18)}16期の集合写真見ました。
+Dialogue: 3,0:09:22.39,0:09:30.39,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,36,-90,36)}素敵！！！
+Dialogue: 3,0:09:25.59,0:09:33.59,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,54,-216,54)}オサレさんとしのぶさん神
+Dialogue: 3,0:09:33.72,0:09:41.72,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(694,18,-54,18)}いいね
+Dialogue: 3,0:09:35.35,0:09:43.35,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1378,36,-738,36)}Ask Harrchan to translate. No need google
+Dialogue: 3,0:09:38.38,0:09:46.38,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1306,54,-666,54)}Oh my pumpkinも、20th記念衣装も、みんなデザイン違ったよね
+Dialogue: 3,0:09:48.89,0:09:56.89,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1270,18,-630,18)}the note on the shirt so meaningful
+Dialogue: 3,0:09:49.73,0:09:57.73,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,36,-162,36)}すてきな意訳よね！
+Dialogue: 3,0:09:50.09,0:09:58.09,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}いい話過ぎる
+Dialogue: 3,0:09:50.91,0:09:58.91,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,72,-72,72)}エモい🥹
+Dialogue: 3,0:09:53.14,0:10:01.14,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(658,90,-18,90)}🌷
+Dialogue: 3,0:09:53.84,0:10:01.84,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(928,108,-288,108)}その気づき方が気持ち良すぎるなw
+Dialogue: 3,0:09:59.62,0:10:07.62,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,18,-144,18)}おつかれさまです
+Dialogue: 3,0:10:00.25,0:10:08.25,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(694,36,-54,36)}熱い！
+Dialogue: 3,0:10:00.87,0:10:08.87,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,54,-198,54)}しのぶさん、神すぎる🥹
+Dialogue: 3,0:10:07.88,0:10:15.88,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1000,18,-360,18)}好きish紅白衣装どこかで見れないかなあ
+Dialogue: 3,0:10:10.26,0:10:18.26,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}オサレさん神
+Dialogue: 3,0:10:27.00,0:10:35.00,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,18,-198,18)}AKBの覚悟にきこえる
+Dialogue: 3,0:10:31.35,0:10:39.35,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんばんは！
+Dialogue: 3,0:10:34.94,0:10:42.94,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,54,-162,54)}sukishhhh
+Dialogue: 3,0:10:44.12,0:10:52.12,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,18,-72,18)}愛だなぁ
+Dialogue: 3,0:10:44.94,0:10:52.94,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,36,-180,36)}湿度が高まっていたと
+Dialogue: 3,0:10:46.01,0:10:54.01,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,54,-198,54)}ｱﾂ曲だった好きish
+Dialogue: 3,0:10:47.67,0:10:55.67,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,72,-162,72)}あらためて、いい曲
+Dialogue: 3,0:10:59.25,0:11:07.25,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,18,-162,18)}最近、涙も☆った❓
+Dialogue: 3,0:11:03.30,0:11:11.30,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,36,-144,36)}☆やるじゃん()
+Dialogue: 3,0:11:06.67,0:11:14.67,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(910,54,-270,54)}メッセージソングへ変わったね！
+Dialogue: 3,0:11:10.14,0:11:18.14,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}神フレーズ🥹
+Dialogue: 3,0:11:16.80,0:11:24.80,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}康ってすごい
+Dialogue: 3,0:11:17.48,0:11:25.48,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,54,-180,54)}ダブルミーニングアツ
+Dialogue: 3,0:11:35.61,0:11:43.61,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,18,-234,18)}来年に繋がるメッセージだね
+Dialogue: 3,0:11:43.63,0:11:51.63,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1018,18,-378,18)}Alamak ... are u sick
+Dialogue: 3,0:11:45.68,0:11:53.68,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1000,36,-360,36)}みんなでジャンプしてるポストの見て泣けた
+Dialogue: 3,0:11:55.70,0:12:03.70,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,18,-126,18)}あけおめ〜❣️
+Dialogue: 3,0:11:57.70,0:12:05.70,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんばんは！
+Dialogue: 3,0:12:11.93,0:12:19.93,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんばんは！
+Dialogue: 3,0:12:12.25,0:12:20.25,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(694,36,-54,36)}foo
+Dialogue: 3,0:12:14.87,0:12:22.87,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,54,-216,54)}第二黄金期始まってます！
+Dialogue: 3,0:12:15.51,0:12:23.51,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,72,-144,72)}景気いいねぇww
+Dialogue: 3,0:12:22.78,0:12:30.78,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんばんは！
+Dialogue: 3,0:12:26.21,0:12:34.21,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,36,-252,36)}99%の努力に1%の運です。
+Dialogue: 3,0:12:27.00,0:12:35.00,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,54,-126,54)}あれは熱かった
+Dialogue: 3,0:12:33.68,0:12:41.68,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんばんは！
+Dialogue: 3,0:12:35.47,0:12:43.47,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,36,-234,36)}はーちゃんの時代も来る‼️
+Dialogue: 3,0:12:35.82,0:12:43.82,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,54,-72,54)}Wooo
+Dialogue: 3,0:12:36.20,0:12:44.20,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(928,72,-288,72)}ムーヴメントより、スタンダードへ
+Dialogue: 3,0:12:39.54,0:12:47.54,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,90,-180,90)}あけおめはーちゃん😆
+Dialogue: 3,0:12:40.06,0:12:48.06,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,108,-108,108)}こんばんは！
+Dialogue: 3,0:12:56.74,0:13:04.74,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,18,-144,18)}素敵大家族AKB
+Dialogue: 3,0:13:00.33,0:13:08.33,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,36,-198,36)}AKBワンチームだね！
+Dialogue: 3,0:13:01.90,0:13:09.90,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,54,-198,54)}ワンチームなAKB✨🥹
+Dialogue: 3,0:13:03.29,0:13:11.29,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,72,-198,72)}家族系AKB🧑‍🧑‍🧒
+Dialogue: 3,0:13:04.63,0:13:12.63,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,90,-90,90)}家族すぎる
+Dialogue: 3,0:13:06.38,0:13:14.38,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,18,-72,18)}wkwk
+Dialogue: 3,0:13:20.76,0:13:28.76,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,18,-144,18)}一体感に泣ける🥲
+Dialogue: 3,0:13:21.64,0:13:29.64,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,36,-126,36)}ワンチームだ✨
+Dialogue: 3,0:13:22.13,0:13:30.13,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,54,-162,54)}ワンチームしてる〜
+Dialogue: 3,0:13:24.45,0:13:32.45,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1270,72,-630,72)}AKB48の知らない友達も黒須さんが映ったことを私に報告してきましたw
+Dialogue: 3,0:13:30.10,0:13:38.10,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,18,-252,18)}harrrr channnn
+Dialogue: 3,0:13:36.89,0:13:44.89,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(910,36,-270,36)}みんなで出れてほんとに良かった
+Dialogue: 3,0:13:37.66,0:13:45.66,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}景気いい！！
+Dialogue: 3,0:13:42.62,0:13:50.62,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(910,18,-270,18)}各家庭でもそんなかんじですよ笑
+Dialogue: 3,0:13:46.07,0:13:54.07,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんばんは！
+Dialogue: 3,0:13:50.22,0:13:58.22,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(676,54,-36,54)}しぶ
+Dialogue: 3,0:14:01.68,0:14:09.68,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,18,-234,18)}はーちゃんいつも控えめやん
+Dialogue: 3,0:14:02.69,0:14:10.69,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1000,36,-360,36)}まだ24時間くらいだから、余韻ひたひただ
+Dialogue: 3,0:14:03.28,0:14:11.28,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,54,-72,54)}気まずい
+Dialogue: 3,0:14:07.93,0:14:15.93,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,72,-198,72)}私も今日小吉でしょん☆
+Dialogue: 3,0:14:07.94,0:14:15.94,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,90,-162,90)}I want 大吉
+Dialogue: 3,0:14:09.81,0:14:17.81,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,18,-144,18)}派手にいこう！！
+Dialogue: 3,0:14:12.93,0:14:20.93,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,36,-126,36)}ガツガツ行こう
+Dialogue: 3,0:14:16.63,0:14:24.63,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,54,-144,54)}ま、占いだから笑
+Dialogue: 3,0:14:17.44,0:14:25.44,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(910,72,-270,72)}紅組の優勝を願っていたけど残念
+Dialogue: 3,0:14:17.46,0:14:25.46,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(910,90,-270,90)}控えめの気持ちじゃなかったので
+Dialogue: 3,0:14:21.95,0:14:29.95,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,18,-252,18)}大吉は調子に乗ってしまうから
+Dialogue: 3,0:14:34.28,0:14:42.28,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,18,-90,18)}ジャンプ！
+Dialogue: 3,0:14:35.34,0:14:43.34,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}ガツガツ行こ
+Dialogue: 3,0:14:36.10,0:14:44.10,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,54,-180,54)}yup wkwkwk
+Dialogue: 3,0:14:36.86,0:14:44.86,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(694,72,-54,72)}円陣？
+Dialogue: 3,0:15:10.06,0:15:18.06,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,18,-144,18)}熱い総監督万歳🙌
+Dialogue: 3,0:15:15.54,0:15:23.54,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}総監督さすが
+Dialogue: 3,0:15:17.41,0:15:25.41,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1090,54,-450,54)}年越しのジャンプもわちゃわちゃしていてよかったね🐏
+Dialogue: 3,0:15:18.38,0:15:26.38,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(982,18,-342,18)}ここからだを毎年更新してるの流石すぎる
+Dialogue: 3,0:15:31.77,0:15:39.77,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,18,-234,18)}ファンクラブ開設も嬉しいね
+Dialogue: 3,0:15:45.35,0:15:53.35,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,18,-180,18)}何日かゆっくりしてね
+Dialogue: 3,0:15:47.50,0:15:55.50,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,36,-180,36)}幸せ涙。素晴らしいね
+Dialogue: 3,0:16:06.82,0:16:14.82,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1396,18,-756,18)}I hope you'll only cry happy tears in 2027
+Dialogue: 3,0:16:11.11,0:16:19.11,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,36,-252,36)}衣装さんも感極まる瞬間だよね
+Dialogue: 3,0:16:16.96,0:16:24.96,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1126,18,-486,18)}衣装さんすごいね、アイドルをキラキラにしてくれる👏👏👏
+Dialogue: 3,0:16:31.67,0:16:39.67,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(676,18,-36,18)}加油
+Dialogue: 3,0:16:32.52,0:16:40.52,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,36,-180,36)}スタッフさんも暖かい
+Dialogue: 3,0:16:34.19,0:16:42.19,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}こんばんは！
+Dialogue: 3,0:16:35.75,0:16:43.75,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1000,72,-360,72)}嬉し涙は悔しい涙の積み重ねだと思います🥹
+Dialogue: 3,0:16:38.10,0:16:46.10,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,90,-216,90)}衣装さん達、素敵すぎる🥹
+Dialogue: 3,0:16:38.89,0:16:46.89,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,108,-234,108)}明後日は柱nightでない
+Dialogue: 3,0:16:41.66,0:16:49.66,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1054,18,-414,18)}Everyone loves Hachan ♡
+Dialogue: 3,0:16:44.05,0:16:52.05,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,36,-162,36)}どんな1年でした？
+Dialogue: 3,0:16:51.06,0:16:59.06,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,18,-126,18)}よいエピソード
+Dialogue: 3,0:16:52.00,0:17:00.00,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(910,54,-270,54)}Harrrchan saiko
+Dialogue: 3,0:16:54.24,0:17:02.24,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(982,36,-342,36)}プロフカード見てくれてるの嬉しい！！💛
+Dialogue: 3,0:17:00.36,0:17:08.36,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1018,18,-378,18)}衣装さんは、アイドルをキラキラにしてくれる
+Dialogue: 3,0:17:03.11,0:17:11.11,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1324,36,-684,36)}already list out new year resolutions?
+Dialogue: 3,0:17:03.28,0:17:11.28,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}こんばんは！
+Dialogue: 3,0:17:06.13,0:17:14.13,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,72,-198,72)}Happyyyyyyy
+Dialogue: 3,0:17:07.26,0:17:15.26,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(946,90,-306,90)}thank you so much
+Dialogue: 3,0:17:18.44,0:17:26.44,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,18,-126,18)}楽しみすぎる！
+Dialogue: 3,0:17:19.32,0:17:27.32,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,36,-162,36)}nicerrrrr
+Dialogue: 3,0:17:20.13,0:17:28.13,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,54,-90,54)}収録回！！
+Dialogue: 3,0:17:27.56,0:17:35.56,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,18,-234,18)}ここから少しは冬休み？？？
+Dialogue: 3,0:17:37.53,0:17:45.53,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1108,18,-468,18)}マレーシアから帰ってきて怒涛の2026年だったね！！
+Dialogue: 3,0:17:40.46,0:17:48.46,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,36,-216,36)}ずきちゃん、ツアーしたい
+Dialogue: 3,0:17:51.67,0:17:59.67,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,18,-144,18)}って言ってたよね
+Dialogue: 3,0:17:55.15,0:18:03.15,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,36,-72,36)}いいね！
+Dialogue: 3,0:18:07.26,0:18:15.26,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,18,-252,18)}紅白の出番前は緊張してた⁉️
+Dialogue: 3,0:18:10.62,0:18:18.62,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(928,36,-288,36)}初見です！紅白お疲れ様でした！！
+Dialogue: 3,0:18:19.58,0:18:27.58,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(982,18,-342,18)}2月11日は公演デビュー10周年だしね
+Dialogue: 3,0:18:24.60,0:18:32.60,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,36,-144,36)}新年おめでとう~
+Dialogue: 3,0:18:24.79,0:18:32.79,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,54,-90,54)}充電期間？
+Dialogue: 3,0:18:26.58,0:18:34.58,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,72,-108,72)}こんばんは！
+Dialogue: 3,0:18:44.15,0:18:52.15,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1198,18,-558,18)}そうだよね、AKB48復帰してからここまで駆け抜けてきたもんね
+Dialogue: 3,0:18:46.07,0:18:54.07,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(910,36,-270,36)}公演１週間休むのは、久々だよね
+Dialogue: 3,0:18:46.23,0:18:54.23,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,54,-72,54)}wwww
+Dialogue: 3,0:18:50.76,0:18:58.76,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,72,-90,72)}NHK48
+Dialogue: 3,0:18:52.62,0:19:00.62,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}NHK 48
+Dialogue: 3,0:19:08.24,0:19:16.24,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんばんは！
+Dialogue: 3,0:19:08.76,0:19:16.76,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(946,36,-306,36)}紅白出場歌手に会えるの楽しみです！
+Dialogue: 3,0:19:30.19,0:19:38.19,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,18,-180,18)}ジ〜ンとしたんだね🥹
+Dialogue: 3,0:19:30.69,0:19:38.69,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,36,-162,36)}ちょっと良くなった
+Dialogue: 3,0:19:32.46,0:19:40.46,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,54,-126,54)}レベルアップ！
+Dialogue: 3,0:19:33.67,0:19:41.67,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,72,-252,72)}NHK48のセンターは堺さん
+Dialogue: 3,0:19:35.84,0:19:43.84,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,90,-126,90)}aiyaaaa
+Dialogue: 3,0:19:38.07,0:19:46.07,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,108,-108,108)}こんばんは！
+Dialogue: 3,0:19:48.02,0:19:56.02,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,18,-216,18)}10年目積み重ねてこ！！
+Dialogue: 3,0:19:53.78,0:20:01.78,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}わかるwww
+Dialogue: 3,0:19:55.64,0:20:03.64,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,54,-72,54)}日記とか
+Dialogue: 3,0:20:01.59,0:20:09.59,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(964,18,-324,18)}好機が近い年　積み重ねが大事　だって
+Dialogue: 3,0:20:04.59,0:20:12.59,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,36,-216,36)}成人式くらいに終わってる
+Dialogue: 3,0:20:09.20,0:20:17.20,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,54,-144,54)}|´-`)ﾁﾗｯ
+Dialogue: 3,0:20:21.73,0:20:29.73,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1036,18,-396,18)}昔、北原さんが新年はリスタートって言ってた！
+Dialogue: 3,0:20:37.00,0:20:45.00,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,18,-144,18)}はじめまして‼️
+Dialogue: 3,0:20:47.14,0:20:55.14,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,18,-216,18)}いともも書いてるんだよね
+Dialogue: 3,0:20:50.21,0:20:58.21,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,36,-90,36)}毎日ブログ
+Dialogue: 3,0:20:55.44,0:21:03.44,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんばんは！
+Dialogue: 3,0:21:10.15,0:21:18.15,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,18,-234,18)}2027年の小さな目標は？
+Dialogue: 3,0:21:16.05,0:21:24.05,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1198,36,-558,36)}今日はむにぎりお迎えしたの‼️いつかご挨拶させたい(◜ᴗ◝ )
+Dialogue: 3,0:21:19.67,0:21:27.67,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(928,18,-288,18)}あと２ヶ月で誕生日おめでとうだね
+Dialogue: 3,0:21:41.67,0:21:49.67,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(982,18,-342,18)}とりあえずファンクラブが凄く楽しみです
+Dialogue: 3,0:21:52.19,0:22:00.19,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,18,-90,18)}説得力ある
+Dialogue: 3,0:21:53.05,0:22:01.05,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,36,-90,36)}日記いいね
+Dialogue: 3,0:21:55.07,0:22:03.07,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}こんばんは！
+Dialogue: 3,0:21:59.85,0:22:07.85,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,72,-90,72)}なるほど！
+Dialogue: 3,0:22:12.24,0:22:20.24,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,18,-198,18)}それ、めっちゃいい！！
+Dialogue: 3,0:22:14.58,0:22:22.58,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(694,36,-54,36)}すてき
+Dialogue: 3,0:22:15.22,0:22:23.22,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,54,-180,54)}めっちゃいいじゃん！
+Dialogue: 3,0:22:15.63,0:22:23.63,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,72,-198,72)}口にするって大事よね！
+Dialogue: 3,0:22:15.91,0:22:23.91,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,90,-108,90)}めっちゃいい
+Dialogue: 3,0:22:16.10,0:22:24.10,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,108,-108,108)}いいと思う！
+Dialogue: 3,0:22:18.26,0:22:26.26,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,126,-72,126)}良いです
+Dialogue: 3,0:22:18.57,0:22:26.57,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(910,144,-270,144)}はるかのnoteは、まさに言霊
+Dialogue: 3,0:22:22.55,0:22:30.55,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,18,-144,18)}使い勝手良さそう
+Dialogue: 3,0:22:25.53,0:22:33.53,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,36,-162,36)}私もそうしようかな
+Dialogue: 3,0:22:30.72,0:22:38.72,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,18,-252,18)}同意してくれるのは嬉しいよね
+Dialogue: 3,0:22:34.50,0:22:42.50,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1036,36,-396,36)}はーちゃんって言葉を持ってる人だと思います。
+Dialogue: 3,0:22:39.06,0:22:47.06,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,18,-252,18)}前向きな感じで良いと思う✨😊
+Dialogue: 3,0:22:40.80,0:22:48.80,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1108,54,-468,54)}harr chan wish u good luck
+Dialogue: 3,0:22:42.08,0:22:50.08,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,72,-234,72)}考え方が明るくなりそう！！
+Dialogue: 3,0:22:47.29,0:22:55.29,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,18,-162,18)}あいの里wwwww
+Dialogue: 3,0:22:56.57,0:23:04.57,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,18,-144,18)}積み重ねだよね🥲
+Dialogue: 3,0:23:03.06,0:23:11.06,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,36,-144,36)}☆にならない？笑
+Dialogue: 3,0:23:21.28,0:23:29.28,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,18,-90,18)}あけおめー
+Dialogue: 3,0:23:23.51,0:23:31.51,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(946,36,-306,36)}肯定することで始まる人生あるからな
+Dialogue: 3,0:23:25.13,0:23:33.13,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1000,54,-360,54)}「わかるー」ってはーちゃんよく言うよね😅
+Dialogue: 3,0:23:27.08,0:23:35.08,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(946,72,-306,72)}絶対そうしよう！（ずんちゃん口癖）
+Dialogue: 3,0:23:40.63,0:23:48.63,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(946,18,-306,18)}bad thing go away
+Dialogue: 3,0:23:51.30,0:23:59.30,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1018,18,-378,18)}めっちゃいいって言ってるって思っちゃうな笑
+Dialogue: 3,0:23:55.52,0:24:03.52,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(694,36,-54,36)}お〜👏
+Dialogue: 3,0:24:05.42,0:24:13.42,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんばんは！
+Dialogue: 3,0:24:06.48,0:24:14.48,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,36,-126,36)}何ヶ国いくの❓
+Dialogue: 3,0:24:19.43,0:24:27.43,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,18,-180,18)}今何ヶ国語話せるの？
+Dialogue: 3,0:24:26.09,0:24:34.09,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,36,-180,36)}あけましておめでとう
+Dialogue: 3,0:24:26.93,0:24:34.93,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1180,54,-540,54)}コツコツ積み上げれるはーちゃんすごいなって思いますT ﹏ T
+Dialogue: 3,0:24:27.26,0:24:35.26,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,72,-72,72)}世界線w
+Dialogue: 3,0:24:35.90,0:24:43.90,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんばんは！
+Dialogue: 3,0:24:40.39,0:24:48.39,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(964,36,-324,36)}あけましておめでとう😆間に合ったー♪
+Dialogue: 3,0:24:46.30,0:24:54.30,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(928,18,-288,18)}芸能界ってそんな世界線だもんね〜
+Dialogue: 3,0:24:59.30,0:25:07.30,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,18,-144,18)}カッコいいっす！
+Dialogue: 3,0:25:00.02,0:25:08.02,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(946,36,-306,36)}決まったことがあると、安定するよね
+Dialogue: 3,0:25:00.60,0:25:08.60,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,54,-72,54)}わかる！
+Dialogue: 3,0:25:06.26,0:25:14.26,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,72,-252,72)}言語を勉強する良さはそれよな
+Dialogue: 3,0:25:06.90,0:25:14.90,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1108,90,-468,90)}成長が常に実感できるものがあると気持ち安定するよね😊
+Dialogue: 3,0:25:07.05,0:25:15.05,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,108,-162,108)}あと、15分だよ〜
+Dialogue: 3,0:25:13.10,0:25:21.10,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1216,18,-576,18)}Hachan's language skill Prooooo~
+Dialogue: 3,0:25:19.04,0:25:27.04,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,36,-144,36)}Chinese?
+Dialogue: 3,0:25:19.32,0:25:27.32,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(982,54,-342,54)}将来どこかで役立つかもしれないですしね
+Dialogue: 3,0:25:21.06,0:25:29.06,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,72,-252,72)}Genius Hachan!
+Dialogue: 3,0:25:22.74,0:25:30.74,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,18,-144,18)}考え方が素敵です
+Dialogue: 3,0:25:24.04,0:25:32.04,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,90,-234,90)}自分も日本語頑張らないと笑
+Dialogue: 3,0:25:27.38,0:25:35.38,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,36,-252,36)}気象予報士目指してみるとか？
+Dialogue: 3,0:25:30.23,0:25:38.23,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1162,54,-522,54)}よくメンバーが海外の方の為に言語覚えたい！って言ってるねー
+Dialogue: 3,0:25:31.47,0:25:39.47,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}hahaha
+Dialogue: 3,0:25:32.93,0:25:40.93,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,72,-198,72)}yes teacher
+Dialogue: 3,0:25:36.04,0:25:44.04,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,36,-162,36)}明日は箱根駅伝だね
+Dialogue: 3,0:25:39.96,0:25:47.96,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1108,18,-468,18)}Multilingual Queen Hachan!
+Dialogue: 3,0:25:40.45,0:25:48.45,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1090,54,-450,54)}個人的にははーちゃんの書く英語を理解することにした
+Dialogue: 3,0:25:41.50,0:25:49.50,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1054,72,-414,72)}you already very pandai
+Dialogue: 3,0:25:46.02,0:25:54.02,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,36,-252,36)}let's Go study
+Dialogue: 3,0:25:46.26,0:25:54.26,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1018,90,-378,90)}偉いと思いますよ。中国語難しいと思うけど。
+Dialogue: 3,0:25:46.29,0:25:54.29,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,108,-72,108)}老师妳好
+Dialogue: 3,0:25:53.62,0:26:01.62,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1000,18,-360,18)}お母さんとスペイン語もいっちゃう？(笑)
+Dialogue: 3,0:25:58.88,0:26:06.88,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,36,-162,36)}手話とかも良さそう
+Dialogue: 3,0:26:02.56,0:26:10.56,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,18,-144,18)}教えてあげるわ笑
+Dialogue: 3,0:26:09.77,0:26:17.77,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1180,36,-540,36)}洋画見て、外国語勉強したくなった　はーちゃん見習って頑張る！
+Dialogue: 3,0:26:12.64,0:26:20.64,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんばんは！
+Dialogue: 3,0:26:22.59,0:26:30.59,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(658,18,-18,18)}👍
+Dialogue: 3,0:26:25.81,0:26:33.81,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(964,36,-324,36)}劇場でも海外の方増えてきてる実感ある
+Dialogue: 3,0:26:27.08,0:26:35.08,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(982,54,-342,54)}毎日自分を律せる秘訣はありますか？🥲🤍
+Dialogue: 3,0:26:29.25,0:26:37.25,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,72,-234,72)}阿部パイセンが教えてくれる
+Dialogue: 3,0:26:37.33,0:26:45.33,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,18,-72,18)}あけおめ
+Dialogue: 3,0:27:00.68,0:27:08.68,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(694,18,-54,18)}スピ？
+Dialogue: 3,0:27:01.43,0:27:09.43,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(928,36,-288,36)}彩永ちゃんと、英語で会話できる❓
+Dialogue: 3,0:27:01.88,0:27:09.88,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(910,54,-270,54)}duolingoとか始めよか？
+Dialogue: 3,0:27:07.70,0:27:15.70,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1036,72,-396,72)}はrrrちゃんには note を続けて欲しい
+Dialogue: 3,0:27:16.91,0:27:24.91,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1000,18,-360,18)}お城！姫路城とか！？シンデレラ城の方！？
+Dialogue: 3,0:27:21.62,0:27:29.62,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,36,-198,36)}あー！城郭検定懐かしい
+Dialogue: 3,0:27:22.32,0:27:30.32,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,54,-144,54)}ノーターだからね
+Dialogue: 3,0:27:24.31,0:27:32.31,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,72,-90,72)}お城いいね
+Dialogue: 3,0:27:26.16,0:27:34.16,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,18,-216,18)}城検定1級取っちゃう？😅
+Dialogue: 3,0:27:33.69,0:27:41.69,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんばんは！
+Dialogue: 3,0:28:08.44,0:28:16.44,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1054,18,-414,18)}ファンクラブイベントって上半期とかに出来そう⁇
+Dialogue: 3,0:28:08.53,0:28:16.53,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(982,36,-342,36)}声に出すって難しいけど大切なことだよね
+Dialogue: 3,0:28:50.54,0:28:58.54,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,18,-216,18)}アクティブすぎるINFP
+Dialogue: 3,0:28:54.93,0:29:02.93,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1126,36,-486,36)}はーちゃんってめっちゃチャレンジャーのイメージある❗️
+Dialogue: 3,0:28:59.13,0:29:07.13,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,18,-252,18)}ファンクラブイベントたのまい
+Dialogue: 3,0:29:03.20,0:29:11.20,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(928,36,-288,36)}最初はちょっとでいいって気持ちで
+Dialogue: 3,0:29:03.25,0:29:11.25,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1072,54,-432,54)}クアラルンプールへ行って、行動力が付いた気がする
+Dialogue: 3,0:29:28.50,0:29:36.50,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,18,-90,18)}すてきです
+Dialogue: 3,0:29:38.54,0:29:46.54,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,18,-234,18)}AKB48のサンフラワー🌼
+Dialogue: 3,0:29:43.43,0:29:51.43,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,36,-216,36)}10年目まだまだ貪欲に！
+Dialogue: 3,0:29:46.35,0:29:54.35,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1504,54,-864,54)}寒い時も暑い時も、sunflowerが太陽の場所を教えます！←はーちゃんの年賀状ガチャ良かった💮
+Dialogue: 3,0:29:56.92,0:30:04.92,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,18,-126,18)}ENFPさん説
+Dialogue: 3,0:30:12.38,0:30:20.38,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんばんは！
+Dialogue: 3,0:30:13.98,0:30:21.98,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,36,-72,36)}👏🏻👏🏻
+Dialogue: 3,0:30:16.10,0:30:24.10,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}大吉でない笑
+Dialogue: 3,0:30:18.11,0:30:26.11,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(964,72,-324,72)}くじに一喜一憂するの好きすぎるwww
+Dialogue: 3,0:30:23.81,0:30:31.81,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,18,-162,18)}よりよくなった中吉
+Dialogue: 3,0:30:24.76,0:30:32.76,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1000,36,-360,36)}why always same arrr
+Dialogue: 3,0:30:31.85,0:30:39.85,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,18,-216,18)}休みの間はSRできるの❓
+Dialogue: 3,0:30:32.24,0:30:40.24,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,54,-108,54)}こんばんは！
+Dialogue: 3,0:30:45.59,0:30:53.59,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,18,-252,18)}♪。.:＊・゜♪。.:＊・゜
+Dialogue: 3,0:30:46.42,0:30:54.42,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}流れはいいよ
+Dialogue: 3,0:30:48.45,0:30:56.45,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1414,54,-774,54)}ちなみに…モデルプレスさんの最強運占いではーちゃんは576位中269位だった（╹◡╹）
+Dialogue: 3,0:30:49.75,0:30:57.75,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1108,72,-468,72)}はｒｒｒちゃん　ＳＲやるんじゃないかなーって思ってた
+Dialogue: 3,0:30:51.03,0:30:59.03,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(676,90,-36,90)}大吉
+Dialogue: 3,0:30:53.86,0:31:01.86,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,18,-90,18)}ないすです
+Dialogue: 3,0:30:55.74,0:31:03.74,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(892,36,-252,36)}happy New year
+Dialogue: 3,0:30:55.81,0:31:03.81,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,108,-90,108)}お疲れ様！
+Dialogue: 3,0:31:00.90,0:31:08.90,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,54,-180,54)}元日から配信ありがと
+Dialogue: 3,0:31:07.77,0:31:15.77,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,18,-234,18)}配信ありがとうございました
+Dialogue: 3,0:31:12.68,0:31:20.68,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(964,36,-324,36)}新年早々はーちゃんが見れて嬉しいです
+Dialogue: 3,0:31:14.36,0:31:22.36,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,54,-126,54)}握手会行くよ〜
+Dialogue: 3,0:31:15.93,0:31:23.93,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,18,-198,18)}おやすみにありがとねー
+Dialogue: 3,0:31:18.13,0:31:26.13,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,72,-234,72)}So fasttttttt
+Dialogue: 3,0:31:19.40,0:31:27.40,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,90,-90,90)}かわいい！
+Dialogue: 3,0:31:20.37,0:31:28.37,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1000,108,-360,108)}Selamat Tahun Baru!!
+Dialogue: 3,0:31:20.65,0:31:28.65,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,126,-72,126)}nooo
+Dialogue: 3,0:31:21.28,0:31:29.28,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(964,36,-324,36)}新年あけましておめでとうございます！
+Dialogue: 3,0:31:25.92,0:31:33.92,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1018,18,-378,18)}Happy new year hachan
+Dialogue: 3,0:31:31.96,0:31:39.96,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,36,-162,36)}I want 大吉
+Dialogue: 3,0:31:32.24,0:31:40.24,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1378,54,-738,54)}Harrrrrrrrchan just stated live 5mins ago
+Dialogue: 3,0:31:32.35,0:31:40.35,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1000,72,-360,72)}so fast bye bye time
+Dialogue: 3,0:31:42.93,0:31:50.93,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,18,-162,18)}はーちゃんっぽい😊
+Dialogue: 3,0:31:43.96,0:31:51.96,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,36,-90,36)}口は閉じよ
+Dialogue: 3,0:31:45.81,0:31:53.81,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,54,-234,54)}49人クイズ、見てください
+Dialogue: 3,0:31:48.30,0:31:56.30,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,72,-72,72)}かわいい
+Dialogue: 3,0:31:48.32,0:31:56.32,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,90,-90,90)}かわいい笑
+Dialogue: 3,0:31:48.81,0:31:56.81,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,108,-162,108)}口は関係あるのw?
+Dialogue: 3,0:31:55.37,0:32:03.37,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,18,-108,18)}こんばんは！
+Dialogue: 3,0:31:56.44,0:32:04.44,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,36,-144,36)}はじめの一歩だね
+Dialogue: 3,0:32:02.36,0:32:10.36,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1360,54,-720,54)}this year always happy dan santai-santai
+Dialogue: 3,0:32:22.04,0:32:30.04,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(946,18,-306,18)}today no go pray?
+Dialogue: 3,0:32:27.36,0:32:35.36,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}chill2
+Dialogue: 3,0:32:32.74,0:32:40.74,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,18,-90,18)}おやすみ😴
+Dialogue: 3,0:32:33.68,0:32:41.68,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,54,-216,54)}道も一歩ずつ進んで行こう
+Dialogue: 3,0:32:52.66,0:33:00.66,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1054,18,-414,18)}harrr channnn good luck
+Dialogue: 3,0:32:53.63,0:33:01.63,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんばんは！
+Dialogue: 3,0:32:55.22,0:33:03.22,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(946,54,-306,54)}間に合って良かった😆良い年明けだ♪
+Dialogue: 3,0:32:55.75,0:33:03.75,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,72,-108,72)}こんばんは！
+Dialogue: 3,0:32:59.42,0:33:07.42,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,90,-90,90)}ありがとう
+Dialogue: 3,0:33:00.85,0:33:08.85,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,18,-144,18)}配信ありがとー！
+Dialogue: 3,0:33:04.67,0:33:12.67,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(964,36,-324,36)}TK Tan kakoiii....
+Dialogue: 3,0:33:05.03,0:33:13.03,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,54,-216,54)}happy always
+Dialogue: 3,0:33:09.89,0:33:17.89,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,18,-144,18)}配信ありがとう！
+Dialogue: 3,0:33:17.89,0:33:25.89,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(946,36,-306,36)}happy always yaaa
+Dialogue: 3,0:33:19.20,0:33:27.20,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,18,-90,18)}ありがとう
+Dialogue: 3,0:33:26.06,0:33:34.06,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,36,-108,36)}こんばんは！
+Dialogue: 3,0:33:26.35,0:33:34.35,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,54,-198,54)}素敵な1年にしようね！
+Dialogue: 3,0:33:27.72,0:33:35.72,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1108,18,-468,18)}See you again this year ne
+Dialogue: 3,0:33:28.16,0:33:36.16,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,72,-198,72)}ありがとうございました
+Dialogue: 3,0:33:29.40,0:33:37.40,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,90,-162,90)}sunflower
+Dialogue: 3,0:33:31.03,0:33:39.03,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1072,108,-432,108)}alwayssss happy arr chan
+Dialogue: 3,0:33:31.21,0:33:39.21,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,126,-144,126)}88888888
+Dialogue: 3,0:33:32.45,0:33:40.45,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1000,144,-360,144)}元気な笑顔が見れてよかった！ありがとう✨
+Dialogue: 3,0:33:33.76,0:33:41.76,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(838,162,-198,162)}ありがとうございました
+Dialogue: 3,0:33:34.73,0:33:42.73,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1162,36,-522,36)}wish u all the best in 2027!!
+Dialogue: 3,0:33:35.42,0:33:43.42,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(856,54,-216,54)}kuaci miss u
+Dialogue: 3,0:33:37.57,0:33:45.57,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1018,18,-378,18)}1日からお顔見せてくれてありがとね➰➰❣️
+Dialogue: 3,0:33:39.10,0:33:47.10,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,72,-144,72)}Ake ome~
+Dialogue: 3,0:33:39.31,0:33:47.31,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,90,-72,90)}バイバイ
+Dialogue: 3,0:33:39.75,0:33:47.75,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(946,108,-306,108)}Selamat Tiduuur 🌻
+Dialogue: 3,0:33:39.76,0:33:47.76,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,126,-90,126)}おやすみー
+Dialogue: 3,0:33:40.55,0:33:48.55,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(928,144,-288,144)}へーいへーい！しょうへいへーい！
+Dialogue: 3,0:33:41.58,0:33:49.58,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,180,-90,180)}おやすみ〜
+Dialogue: 3,0:33:41.66,0:33:49.66,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,198,-108,198)}ありがとー！
+Dialogue: 3,0:33:41.75,0:33:49.75,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(712,216,-72,216)}またねー
+Dialogue: 3,0:33:42.83,0:33:50.83,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,36,-126,36)}bye bye
+Dialogue: 3,0:33:43.06,0:33:51.06,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(1144,162,-504,162)}tk tan always be with hachan
+Dialogue: 3,0:33:44.08,0:33:52.08,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(784,54,-144,54)}おやすみなさーい
+Dialogue: 3,0:33:44.41,0:33:52.41,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(766,234,-126,234)}Byebye~
+Dialogue: 3,0:33:45.34,0:33:53.34,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(694,252,-54,252)}またね
+Dialogue: 3,0:33:45.38,0:33:53.38,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,270,-108,270)}おやすみ〜！
+Dialogue: 3,0:33:46.17,0:33:54.17,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(676,18,-36,18)}再见
+Dialogue: 3,0:33:47.72,0:33:55.72,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,72,-108,72)}よろしくー！
+Dialogue: 3,0:33:47.96,0:33:55.96,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(946,90,-306,90)}おつかれさまでした～(*^.^*)
+Dialogue: 3,0:33:49.19,0:33:57.19,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(874,108,-234,108)}selamat malam
+Dialogue: 3,0:33:50.08,0:33:58.08,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(748,126,-108,126)}おやすみー！
+Dialogue: 3,0:33:51.27,0:33:59.27,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(802,36,-162,36)}またね！おやすみ〜
+Dialogue: 3,0:33:51.72,0:33:59.72,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(820,144,-180,144)}おやすみはーちゃん！
+Dialogue: 3,0:33:53.39,0:34:01.39,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(730,54,-90,54)}おやすみ〜
+Dialogue: 3,0:33:56.03,0:34:04.03,danmakuFont,,0000,0000,0000,,{\alpha&H1A&\move(694,18,-54,18)}またね
